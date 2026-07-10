@@ -1,0 +1,23 @@
+{
+  "token": "ВСТАВЬ_СЮДА_ТОКЕН_БОТА",
+
+  "roles": {
+    "owner": "1524947516519354409",
+    "moderator": "1524990039493447711"
+  },
+
+  "categories": {
+    "applications": "",
+    "reports": "",
+    "closedApplications": "",
+    "closedReports": "",
+    "logs": ""
+  },
+
+  "channels": {
+    "applicationPanel": "",
+    "reportPanel": ""
+  },
+
+  "serverName": "Rustme"
+}
